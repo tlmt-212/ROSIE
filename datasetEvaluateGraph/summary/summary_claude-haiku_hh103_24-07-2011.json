@@ -1,0 +1,22 @@
+[
+    {
+        "sequence_id": "hh103-night-2011-07-24-Sunday",
+        "paragraph_summary": "Night Summary:\nIn the early morning hours, the individual transitioned from bed to the bathroom, spending 9 minutes there. They then returned to the bedroom and slept for approximately 2.8 hours. Later in the evening, they took evening medications in the bathroom for a brief moment, followed by watching TV in the living room for 75 minutes. Before retiring for the night, they made a quick bathroom visit and spent a minute dressing in the bedroom. They then settled in for a longer sleep period of about 5.4 hours, completing their nighttime routine."
+    },
+    {
+        "sequence_id": "hh103-morning-2011-07-24-Sunday",
+        "paragraph_summary": "Morning Summary:\nIn the early morning, the individual transitioned from bed to the bathroom for about 7 minutes. They then returned to bed and slept for an additional 72 minutes. After waking, they spent 4 minutes on personal hygiene in the bathroom. Moving to the kitchen, they prepared breakfast for 9 minutes, then sat in the work area to eat for 15 minutes. A brief 4-minute bathroom visit followed, after which they spent 9 minutes on the phone in the living room."
+    },
+    {
+        "sequence_id": "hh103-afternoon-2011-07-24-Sunday",
+        "paragraph_summary": "Based on the single activity provided, here's a concise summary:\n\nIn the early afternoon, specifically around 1:32 PM, the individual spent approximately 3 minutes in the bathroom using the toilet.\n\nNote: With only one data point, the summary is necessarily brief. A more comprehensive daily habits summary would benefit from multiple sensor data entries across different times of day."
+    },
+    {
+        "sequence_id": "hh103-afternoon-23-2011-07-24-Sunday",
+        "paragraph_summary": "Based on the single activity provided, here's a summary:\n\nIn the afternoon around 4:40 PM, the individual spent approximately 6 minutes engaged in personal hygiene activities in the bathroom, likely performing routine tasks such as washing hands, brushing teeth, or other personal care routines."
+    },
+    {
+        "sequence_id": "hh103-evening-2011-07-24-Sunday",
+        "paragraph_summary": "In the evening, the individual spent time preparing dinner in the kitchen, with multiple cooking sessions totaling about 20 minutes. They then moved to the work area to eat dinner, with three separate eating periods lasting approximately 39 minutes. After dinner, they engaged in personal hygiene in the bathroom for 7 minutes, and then briefly dressed in the bedroom for 1 minute."
+    }
+]

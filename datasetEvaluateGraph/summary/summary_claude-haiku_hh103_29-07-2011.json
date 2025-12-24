@@ -1,0 +1,22 @@
+[
+    {
+        "sequence_id": "hh103-night-2011-07-29-Friday",
+        "paragraph_summary": "Night Activities:\nIn the late night hours, the individual first transitioned to the bathroom, spending 5 minutes preparing. They then went to bed and slept for nearly 4 hours (230 minutes). Later in the evening, after bathing for 10 minutes, they briefly dressed and then watched television in the living room for about 2 hours (137 minutes). Before retiring for the night, they spent a few minutes on personal hygiene in the bathroom. Finally, they returned to the bedroom and slept for an additional 1.7 hours (103 minutes)."
+    },
+    {
+        "sequence_id": "hh103-morning-2011-07-29-Friday",
+        "paragraph_summary": "Morning Routine Summary:\nIn the early morning, the individual began with a brief bathroom transition around 5:00 AM, followed by a substantial sleep period of about 2.5 hours. After waking, they returned to the bathroom for another transition, then resumed sleeping for a short 44-minute period. Around 8:30 AM, they used the bathroom twice, with a brief dressing session in between. The morning concluded with breakfast preparation in the kitchen, suggesting a gradual start to the day with multiple sleep interruptions and bathroom visits before fully beginning morning activities."
+    },
+    {
+        "sequence_id": "hh103-afternoon-2011-07-29-Friday",
+        "paragraph_summary": "During the midday hours, the individual first used the bathroom for a brief toilet visit around 12:15 PM. Shortly after, at 12:23 PM, they had another quick bathroom stop. Immediately following this, they spent 44 minutes getting out of bed in the living room. Later in the early afternoon, around 1:11 PM, they made another brief bathroom visit, then proceeded to dress in the bedroom for approximately one minute."
+    },
+    {
+        "sequence_id": "hh103-afternoon-23-2011-07-29-Friday",
+        "paragraph_summary": "Based on the single activity provided, here's a summary:\n\nIn the afternoon around 4:58 PM, the individual spent approximately 2 minutes in the bathroom using the toilet.\n\nNote: With only one data point, the summary is necessarily brief. A more comprehensive daily habits summary would benefit from multiple sensor events across different time periods."
+    },
+    {
+        "sequence_id": "hh103-evening-2011-07-29-Friday",
+        "paragraph_summary": "Evening Summary:\nIn the early evening, the individual worked at their work area for 38 minutes. Then they moved to the kitchen and spent 9 minutes preparing dinner. Returning to the work area, they ate dinner for 20 minutes. Shortly after, they went back to the kitchen for an additional 2 minutes of dinner preparation and then returned to the work area to continue eating for 29 minutes. Later in the evening, they spent 7 minutes in the bathroom for personal hygiene. Afterward, they relaxed in the living room and used the phone for 8 minutes."
+    }
+]
